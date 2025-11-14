@@ -1,2 +1,18 @@
-Bu dosya docs klasöründeki 1.txt dosyasıdır.
-
+[[22, 27, 16, 2, 18, 6] — Insertion Sort Aşamaları
+Adım 1: [22, 27, 16, 2, 18, 6]
+Adım 2: [16, 22, 27, 2, 18, 6]
+Adım 3: [2, 16, 22, 27, 18, 6]
+Adım 4: [2, 16, 18, 22, 27, 6]
+Adım 5: [2, 6, 16, 18, 22, 27]
+2) Insertion Sort Big-O Gösterimi
+Worst e: O(n²)
+Average Case: O(n²)
+Best Case: O(n)
+Dizi tamamen ters sıralı olduğunda (en kötü), algoritma n² davranır.
+3) 18 sayısı hangi case’e girer?
+→ Average Case
+4) [7, 3, 5, 8, 2, 9, 4, 15, 6] — Selection Sort İlk 4 Adım
+Adım 1:[2, 3, 5, 8, 9, 7, 4, 15, 6]
+Adım 2: [2, 3, 5, 8, 9, 7, 4, 15, 6]
+Adım 3:[2, 3, 4, 8, 9, 7, 5, 15, 6]
+Adım 4: [2, 3, 4, 5, 9, 7, 8, 15, 6]
